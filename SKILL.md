@@ -1,40 +1,9 @@
 ---
 name: slack-collaboration
 description: Orchestrate Slack workspace communication — send messages, manage threads, search conversations, create channels, share files, manage canvases, and schedule messages. Use when posting to Slack, searching message history, creating channels, sharing updates, drafting announcements, managing threads, uploading files, or coordinating team communication.
-version: "1.0.0"
 license: Apache-2.0
 compatibility: Requires mcp-slack server connected with bot token. Optional: mcp-github for PR notifications, mcp-cicd for deploy alerts, mcp-itsm for incident channels.
-allowed-tools:
-  - list_channels
-  - get_channel_history
-  - get_thread
-  - search_messages
-  - list_users
-  - get_user
-  - list_members
-  - send_message
-  - open_dm
-  - add_reaction
-  - set_channel_topic
-  - upload_file
-  - create_channel
-  - create_canvas
-  - update_canvas
-  - read_canvas
-  - add_bookmark
-  - schedule_message
-  - delete_scheduled_message
-tags:
-  - communication
-  - slack
-  - messaging
-  - collaboration
-  - channels
-  - threads
-references:
-  - references/tool-sequences.md
-  - references/cross-mcp-workflows.md
-  - references/examples.md
+allowed-tools: [list_channels, get_channel_history, get_thread, search_messages, list_users, get_user, list_members, send_message, open_dm, add_reaction, set_channel_topic, upload_file, create_channel, create_canvas, update_canvas, read_canvas, add_bookmark, schedule_message, delete_scheduled_message]
 metadata:
   author: Zavora AI
   mcp-server: mcp-slack
